@@ -1,0 +1,216 @@
+{
+  "study": "green-steel-cbam-calculator",
+  "routes": [
+    {
+      "id": "bf",
+      "n": "Blast furnace + oxygen converter",
+      "sn": "BF-BOF",
+      "ore": 1.6,
+      "oreX": 1,
+      "mc": 0.75,
+      "scrap": 0.1,
+      "mwh": 0.05,
+      "other": 70,
+      "lab": 25,
+      "capex": 900,
+      "co2d": 2.35,
+      "conf": "C",
+      "what": "India's integrated route. High-ash Indian coal is too poor for coke, so most metallurgical coal is imported, and Indian furnaces use more coke per tonne than Japanese or Korean ones."
+    },
+    {
+      "id": "dri-if",
+      "n": "Coal DRI + induction furnace",
+      "sn": "Coal DRI-IF",
+      "ore": 1.45,
+      "oreX": 1.1,
+      "tc": 1.2,
+      "scrap": 0.25,
+      "mwh": 0.75,
+      "other": 45,
+      "lab": 15,
+      "capex": 350,
+      "co2d": 1.75,
+      "conf": "C",
+      "what": "India's own route: rotary kilns reduce lump ore or pellets with non-coking coal, and induction furnaces melt the sponge iron with some scrap. Cheap to build and run small, but it cannot remove phosphorus or sulphur, so it makes long products."
+    },
+    {
+      "id": "gas-eaf",
+      "n": "Gas DRI + electric arc furnace",
+      "sn": "Gas DRI-EAF",
+      "ore": 1.45,
+      "oreX": 1.25,
+      "gas": 9.5,
+      "scrap": 0.15,
+      "mwh": 0.65,
+      "other": 60,
+      "lab": 25,
+      "capex": 650,
+      "co2d": 0.65,
+      "conf": "C",
+      "what": "Shaft furnaces reduce DR-grade pellets with natural gas (Midrex, Energiron). The Gulf and Iran's route; India's few gas DRI plants depend on imported LNG."
+    },
+    {
+      "id": "scrap",
+      "n": "Scrap electric arc furnace",
+      "sn": "Scrap EAF",
+      "ore": 0,
+      "scrap": 1.1,
+      "mwh": 0.45,
+      "other": 60,
+      "lab": 25,
+      "capex": 300,
+      "co2d": 0.1,
+      "conf": "C",
+      "what": "The US and Turkish route: melt scrap. Lowest CO2 and capital, but India generates little old scrap yet, so scrap is dear and imported."
+    },
+    {
+      "id": "h2",
+      "n": "Green hydrogen DRI + electric arc furnace",
+      "sn": "H2 DRI-EAF",
+      "ore": 1.45,
+      "oreX": 1.25,
+      "h2": 50,
+      "scrap": 0.15,
+      "re": 0.65,
+      "other": 60,
+      "lab": 25,
+      "capex": 800,
+      "co2d": 0.08,
+      "conf": "C",
+      "what": "A shaft furnace run on electrolytic hydrogen, with the arc furnace on renewable power. First plants in Sweden and Germany; India has pilots. The hydrogen price decides it."
+    }
+  ],
+  "india_steel_years": [
+    {
+      "fy": 2021,
+      "crude": 103.54,
+      "fin": 96.2,
+      "cons": 94.89,
+      "imp": 4752,
+      "exp": 10784,
+      "pig": 4.88,
+      "dri": 34.38
+    },
+    {
+      "fy": 2022,
+      "crude": 120.29,
+      "fin": 113.6,
+      "cons": 105.75,
+      "imp": 4669,
+      "exp": 13494,
+      "pig": 6.26,
+      "dri": 39.2,
+      "util": 78
+    },
+    {
+      "fy": 2023,
+      "crude": 127.2,
+      "fin": 123.2,
+      "cons": 119.89,
+      "imp": 6022,
+      "exp": 6716,
+      "pig": 5.86,
+      "dri": 43.62,
+      "util": 79
+    },
+    {
+      "fy": 2024,
+      "crude": 144.3,
+      "fin": 139.15,
+      "cons": 136.29,
+      "imp": 8320,
+      "exp": 7487,
+      "pig": 7.36,
+      "dri": 51.56,
+      "util": 80
+    },
+    {
+      "fy": 2025,
+      "crude": 152.18,
+      "fin": 146.69,
+      "cons": 152.13,
+      "imp": 9551,
+      "exp": 4858,
+      "pig": 8.33,
+      "dri": 55.76,
+      "util": 76
+    },
+    {
+      "fy": 2026,
+      "crude": 170.15,
+      "fin": 160.94,
+      "cons": 163.74,
+      "imp": 6524,
+      "exp": 6601,
+      "pig": 8.42,
+      "dri": 54.9,
+      "util": 77,
+      "prov": true
+    }
+  ],
+  "base_prices_usd": {
+    "ore": 85,
+    "mc": 220,
+    "tc": 80,
+    "scrap": 390,
+    "gas": 11,
+    "grid": 85,
+    "re": 50,
+    "h2": 4.5,
+    "co2": 0
+  },
+  "india_grid_co2_t_mwh": 0.71,
+  "eu_bf_bof_benchmark_tco2": 1.328,
+  "cbam_schedule": [
+    {
+      "year": 2026,
+      "free_alloc_pct": 97.5
+    },
+    {
+      "year": 2027,
+      "free_alloc_pct": 95.0
+    },
+    {
+      "year": 2028,
+      "free_alloc_pct": 90.0
+    },
+    {
+      "year": 2029,
+      "free_alloc_pct": 77.5
+    },
+    {
+      "year": 2030,
+      "free_alloc_pct": 51.5
+    },
+    {
+      "year": 2031,
+      "free_alloc_pct": 39.0
+    },
+    {
+      "year": 2032,
+      "free_alloc_pct": 26.5
+    },
+    {
+      "year": 2033,
+      "free_alloc_pct": 14.0
+    },
+    {
+      "year": 2034,
+      "free_alloc_pct": 0.0
+    }
+  ],
+  "sources": [
+    {
+      "label": "ManufacturingAtlas steel.js (Joint Plant Committee & IEA/Midrex)",
+      "detail": "Five crude steelmaking routes, FY21\u2013FY26 Indian crude steel output (170.15 Mt FY26 prov.), and Indian CEA 0.71 tCO\u2082/MWh grid intensity."
+    },
+    {
+      "label": "EU CBAM Regulation (2023/956) Phase-Out Schedule",
+      "detail": "Official free-allocation phase-out from 97.5% (2026) to 0% (2034) against the 1.328 tCO\u2082/t hot-metal/BF-BOF product benchmark."
+    },
+    {
+      "label": "India-to-EU Landed Trade Benchmarks",
+      "detail": "Bulk coil freight ($55/t) and USD/EUR conversion (1.16) plus domestic carbon-price credit deduction mechanism."
+    }
+  ]
+}
